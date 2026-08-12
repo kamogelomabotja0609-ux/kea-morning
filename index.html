@@ -1,0 +1,1654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Good Morning Mo 🦷💙</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 15% 20%, rgba(255,255,255,.4) 0 5px, transparent 6px),
+        radial-gradient(circle at 80% 70%, rgba(255,255,255,.3) 0 7px, transparent 8px),
+        linear-gradient(135deg, #72d8f7, #55b9e8, #8798e9);
+
+    background-size: 150px 150px, 190px 190px, 100% 100%;
+
+    font-family: "Quicksand", sans-serif;
+    color: #285477;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ------------------------------
+   FLOATING BUBBLES
+------------------------------ */
+
+.bubble {
+    position: fixed;
+    border-radius: 50%;
+
+    background: rgba(255,255,255,.25);
+
+    border: 2px solid rgba(255,255,255,.4);
+
+    box-shadow:
+        inset 4px 4px 8px rgba(255,255,255,.4),
+        0 8px 20px rgba(40,100,160,.12);
+
+    animation: float 6s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+.b1 {
+    width: 65px;
+    height: 65px;
+    top: 8%;
+    left: 7%;
+}
+
+.b2 {
+    width: 25px;
+    height: 25px;
+    top: 18%;
+    right: 10%;
+    animation-delay: 1s;
+}
+
+.b3 {
+    width: 90px;
+    height: 90px;
+    bottom: 7%;
+    left: 7%;
+    animation-delay: 2s;
+}
+
+.b4 {
+    width: 40px;
+    height: 40px;
+    bottom: 14%;
+    right: 8%;
+    animation-delay: 3s;
+}
+
+@keyframes float {
+
+    0%,100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-18px);
+    }
+}
+
+/* ------------------------------
+   NOTEBOOK
+------------------------------ */
+
+.notebook {
+
+    width: 92%;
+    max-width: 720px;
+    height: 90vh;
+
+    position: relative;
+
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            rgba(255,255,255,.10) 0px,
+            rgba(255,255,255,.10) 1px,
+            transparent 1px,
+            transparent 34px
+        ),
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.30),
+            rgba(255,255,255,.12)
+        );
+
+    border: 2px solid rgba(255,255,255,.5);
+
+    border-radius: 40px;
+
+    box-shadow:
+        0 25px 70px rgba(20,80,130,.3),
+        inset 0 0 40px rgba(255,255,255,.12);
+
+    backdrop-filter: blur(10px);
+
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ------------------------------
+   SPIRAL
+------------------------------ */
+
+.spiral {
+    position: absolute;
+    left: 12px;
+    top: 8%;
+    bottom: 8%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.spiral span {
+
+    width: 20px;
+    height: 20px;
+
+    border: 3px solid white;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 2px 5px rgba(30,90,130,.2);
+}
+
+/* ------------------------------
+   SLIDES
+------------------------------ */
+
+.slide {
+
+    width: 84%;
+    max-height: 82%;
+
+    display: none;
+
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    animation: appear .6s ease;
+}
+
+.slide.active {
+    display: flex;
+}
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+        transform: translateY(18px) scale(.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* ------------------------------
+   HANDWRITING
+------------------------------ */
+
+.hand {
+    font-family: "Patrick Hand", cursive;
+}
+
+/* ------------------------------
+   TITLES
+------------------------------ */
+
+h1 {
+
+    font-family: "Patrick Hand", cursive;
+
+    font-size: clamp(3rem, 9vw, 5rem);
+
+    color: white;
+
+    text-shadow:
+        3px 3px 0 #4b9fd0,
+        0 5px 15px rgba(30,80,130,.25);
+
+    margin-bottom: 12px;
+}
+
+h2 {
+
+    font-family: "Patrick Hand", cursive;
+
+    font-size: clamp(2rem, 7vw, 3.3rem);
+
+    color: white;
+
+    text-shadow:
+        2px 2px 0 #4b9fd0;
+
+    margin-bottom: 18px;
+}
+
+/* ------------------------------
+   DENTAL EMOJIS
+------------------------------ */
+
+.dental {
+
+    font-size: 4.8rem;
+
+    margin-bottom: 10px;
+
+    animation: toothFloat 3s ease-in-out infinite;
+
+    filter:
+        drop-shadow(0 8px 10px rgba(30,90,140,.25));
+}
+
+@keyframes toothFloat {
+
+    0%,100% {
+        transform: translateY(0) rotate(-3deg);
+    }
+
+    50% {
+        transform: translateY(-10px) rotate(3deg);
+    }
+}
+
+/* ------------------------------
+   THOUGHT BUBBLE
+------------------------------ */
+
+.thought {
+
+    position: relative;
+
+    background: rgba(255,255,255,.92);
+
+    padding: 25px 30px;
+
+    border-radius: 38px;
+
+    max-width: 580px;
+
+    margin: 10px 0;
+
+    font-size: clamp(1.15rem, 3vw, 1.4rem);
+
+    line-height: 1.7;
+
+    color: #285477;
+
+    border: 2px solid rgba(255,255,255,.85);
+
+    box-shadow:
+        0 12px 30px rgba(30,90,140,.15),
+        inset 0 2px 0 rgba(255,255,255,.9);
+
+    animation: thoughtPop .55s ease;
+}
+
+/* little bubble tail */
+
+.thought::before {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: -18px;
+    left: 18%;
+
+    width: 22px;
+    height: 22px;
+
+    background: rgba(255,255,255,.92);
+
+    border-radius: 50%;
+}
+
+.thought::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: -30px;
+    left: 13%;
+
+    width: 11px;
+    height: 11px;
+
+    background: rgba(255,255,255,.92);
+
+    border-radius: 50%;
+}
+
+@keyframes thoughtPop {
+
+    from {
+        opacity: 0;
+        transform: scale(.82);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.highlight {
+
+    color: #4775c9;
+
+    font-weight: 700;
+}
+
+/* ------------------------------
+   NEXT BUTTON
+------------------------------ */
+
+.next {
+
+    margin-top: 28px;
+
+    border: none;
+
+    background: white;
+
+    color: #3978a6;
+
+    font-family: "Patrick Hand", cursive;
+
+    font-size: 1.3rem;
+
+    padding: 13px 30px;
+
+    cursor: pointer;
+
+    position: relative;
+
+    border-radius: 48% 52% 45% 55% / 52% 48% 55% 45%;
+
+    box-shadow:
+        0 8px 20px rgba(30,90,140,.22);
+
+    transition: .25s;
+
+    animation: buttonFloat 3s ease-in-out infinite;
+}
+
+.next:hover {
+
+    transform: scale(1.08) rotate(-2deg);
+
+    box-shadow:
+        0 12px 28px rgba(30,90,140,.3);
+}
+
+@keyframes buttonFloat {
+
+    0%,100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-4px);
+    }
+}
+
+/* ------------------------------
+   FEELING BUTTONS
+------------------------------ */
+
+.feelings {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    max-width: 560px;
+
+    margin-top: 15px;
+}
+
+.feeling {
+
+    border: 2px solid rgba(255,255,255,.8);
+
+    background: rgba(255,255,255,.78);
+
+    color: #285477;
+
+    padding: 12px 17px;
+
+    border-radius: 30px;
+
+    font-family: "Quicksand", sans-serif;
+
+    cursor: pointer;
+
+    font-size: 1rem;
+
+    transition: .2s;
+}
+
+.feeling:hover {
+
+    transform: translateY(-3px);
+
+    background: white;
+}
+
+.feeling.selected {
+
+    background: #4775c9;
+
+    color: white;
+
+    border-color: white;
+
+    transform: scale(1.05);
+}
+
+/* ------------------------------
+   TEXT BOX
+------------------------------ */
+
+textarea {
+
+    width: 100%;
+
+    max-width: 540px;
+
+    min-height: 110px;
+
+    margin-top: 18px;
+
+    padding: 17px;
+
+    resize: none;
+
+    outline: none;
+
+    border-radius: 25px;
+
+    border: 2px dashed #82cce8;
+
+    background: rgba(255,255,255,.9);
+
+    font-family: "Quicksand", sans-serif;
+
+    font-size: 1rem;
+
+    color: #285477;
+}
+
+textarea:focus {
+
+    border-color: #658bd5;
+
+    box-shadow:
+        0 0 0 4px rgba(101,139,213,.12);
+}
+
+/* ------------------------------
+   QUIZ
+------------------------------ */
+
+.quiz-options {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    width: 100%;
+
+    max-width: 500px;
+
+    margin-top: 15px;
+}
+
+.quiz-option {
+
+    padding: 14px 20px;
+
+    border: 2px solid rgba(255,255,255,.8);
+
+    border-radius: 25px;
+
+    background: rgba(255,255,255,.88);
+
+    color: #285477;
+
+    cursor: pointer;
+
+    font-family: "Quicksand", sans-serif;
+
+    font-size: 1rem;
+
+    transition: .25s;
+}
+
+.quiz-option:hover {
+
+    transform: translateY(-3px);
+
+    background: white;
+}
+
+.quiz-option.correct {
+
+    background: #8ee3b0;
+
+    color: #165b39;
+
+    border-color: #54bf82;
+}
+
+.quiz-option.wrong {
+
+    background: #ffd1d1;
+
+    color: #9b3434;
+
+    border-color: #f29b9b;
+}
+
+/* ------------------------------
+   VERSE NOTE
+------------------------------ */
+
+.verse-note {
+
+    background: #fffdf0;
+
+    color: #555;
+
+    padding: 28px;
+
+    max-width: 550px;
+
+    border-radius: 8px 28px 8px 28px;
+
+    transform: rotate(-1.5deg);
+
+    box-shadow:
+        5px 8px 18px rgba(50,70,90,.18);
+
+    font-family: "Patrick Hand", cursive;
+
+    font-size: 1.45rem;
+
+    line-height: 1.5;
+
+    position: relative;
+}
+
+.verse-note::before {
+
+    content: "📌";
+
+    position: absolute;
+
+    top: -18px;
+
+    right: 18px;
+
+    font-size: 1.7rem;
+}
+
+/* ------------------------------
+   CONFETTI
+------------------------------ */
+
+.confetti {
+
+    position: fixed;
+
+    top: -50px;
+
+    z-index: 999;
+
+    pointer-events: none;
+
+    animation: confettiFall 3s linear forwards;
+}
+
+@keyframes confettiFall {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+/* ------------------------------
+   PAGE NUMBER
+------------------------------ */
+
+.page {
+
+    position: absolute;
+
+    bottom: 17px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: rgba(255,255,255,.75);
+
+    font-size: .85rem;
+}
+
+/* ------------------------------
+   MOBILE
+------------------------------ */
+
+@media(max-width:600px) {
+
+    .notebook {
+
+        width: 94%;
+
+        height: 91vh;
+
+        border-radius: 30px;
+    }
+
+    .slide {
+
+        width: 82%;
+    }
+
+    .thought {
+
+        padding: 21px;
+
+        font-size: 1.08rem;
+    }
+
+    .dental {
+
+        font-size: 4rem;
+    }
+
+    .feelings {
+
+        gap: 7px;
+    }
+
+    .feeling {
+
+        padding: 10px 13px;
+
+        font-size: .9rem;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+<!-- FLOATING BUBBLES -->
+
+<div class="bubble b1"></div>
+<div class="bubble b2"></div>
+<div class="bubble b3"></div>
+<div class="bubble b4"></div>
+
+
+<!-- NOTEBOOK -->
+
+<main class="notebook">
+
+    <!-- SPIRAL -->
+
+    <div class="spiral">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+
+    <!-- =====================================
+         SLIDE 1
+    ====================================== -->
+
+    <section class="slide active">
+
+        <div class="dental">🦷</div>
+
+        <h1>Good morning, Kea 💙</h1>
+
+        <div class="thought hand">
+
+            I hope you're having an amazing morning. 🫧
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🦷
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         SLIDE 2
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought hand">
+
+            Before we get into anything...
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🫧
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         SLIDE 3
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought">
+
+            Let's check in on you. 💙
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🦷
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         SLIDE 4
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought hand">
+
+            How are you feeling this morning?
+
+        </div>
+
+        <div class="feelings">
+
+            <button class="feeling" onclick="selectFeeling(this)">
+                😊 Good
+            </button>
+
+            <button class="feeling" onclick="selectFeeling(this)">
+                😴 Tired
+            </button>
+
+            <button class="feeling" onclick="selectFeeling(this)">
+                😐 Okay
+            </button>
+
+            <button class="feeling" onclick="selectFeeling(this)">
+                😣 Stressed
+            </button>
+
+            <button class="feeling" onclick="selectFeeling(this)">
+                🥹 Emotional
+            </button>
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🫧
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         SLIDE 5
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought">
+
+            Want to tell me why?
+
+        </div>
+
+        <textarea
+            id="feelingText"
+            placeholder="It can be something simple... like 'I'm stressed about school.' 💙">
+        </textarea>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🦷
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         SLIDE 6
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought hand">
+
+            You don't have to write a whole essay.
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🫧
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         SLIDE 7
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought">
+
+            Even if you simply tell me what's on your mind...
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 💙
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         SLIDE 8
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought hand">
+
+            ...it helps me know how to pray for you. 🤍
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🫧
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         SLIDE 9
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought">
+
+            Before you start your day...
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🦷
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         SLIDE 10
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought hand">
+
+            Take a few seconds to start your day with God. 💙
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            START 🤍
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         PRAYER 1
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="dental">🙏🏽</div>
+
+        <div class="thought hand">
+
+            Father, thank You for helping me through.
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🫧
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         PRAYER 2
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought hand">
+
+            Remind me that I don't have to do today alone.
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            AMEN 🤍
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         QUIZ INTRO
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="dental">🦷</div>
+
+        <h2>Okay, future dentist...</h2>
+
+        <div class="thought hand">
+
+            Time for your tiny dentist quiz. 😂🦷
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            I'M READY 🦷
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         QUIZ
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought">
+
+            Which part of the tooth contains the nerves and blood vessels?
+
+        </div>
+
+        <div class="quiz-options">
+
+            <button class="quiz-option" onclick="answerQuiz(this,false)">
+                A. Enamel
+            </button>
+
+            <button class="quiz-option" onclick="answerQuiz(this,false)">
+                B. Dentin
+            </button>
+
+            <button class="quiz-option" onclick="answerQuiz(this,true)">
+                C. Pulp
+            </button>
+
+            <button class="quiz-option" onclick="answerQuiz(this,false)">
+                D. Cementum
+            </button>
+
+        </div>
+
+        <div id="quizMessage"
+             class="hand"
+             style="margin-top:15px;font-size:1.3rem;">
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         QUIZ SUCCESS
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="dental">🦷💙</div>
+
+        <div class="thought hand">
+
+            YESSSSSSS! 😂🦷
+
+            <br><br>
+
+            Look at you, future dentist!
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🫧
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         CHALLENGE INTRO
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought">
+
+            And now...
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 💙
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         CHALLENGE
+    ====================================== -->
+
+    <section class="slide">
+
+        <h2>Your tiny little challenge 🌷</h2>
+
+        <div class="thought hand">
+
+            Text someone you haven't spoken to in a long time.
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🫧
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         CHALLENGE 2
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought hand">
+
+            Tell them that you love them.
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 💙
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         CHALLENGE 3
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought hand">
+
+            Tell them that they are appreciated.
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🫧
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         CHALLENGE 4
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought">
+
+            Make someone's morning a little brighter. ☀️
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            I WILL 💙
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         VERSE
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="verse-note">
+
+            <strong>
+                “Kind words are like honey—
+                sweet to the soul.”
+            </strong>
+
+            <br><br>
+
+            Proverbs 16:24
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🫧
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         VERSE REFLECTION
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought hand">
+
+            Sometimes something as small as a kind word...
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 💙
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         VERSE REFLECTION 2
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought hand">
+
+            ...can completely change someone's day.
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🫧
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         DAY VERSE
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="verse-note">
+
+            “This is the day that the Lord has made;
+
+            <br>
+
+            we will rejoice and be glad in it.”
+
+            <br><br>
+
+            Psalm 118:24
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 💙
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         GRATITUDE
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought hand">
+
+            You woke up today, Kea.
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🫧
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         GRATITUDE 2
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought hand">
+
+            That alone is something to be grateful for. 🤍
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 💙
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         GRATITUDE 3
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought">
+
+            So don't rush past today.
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🫧
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         GRATITUDE 4
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought hand">
+
+            There's still so much goodness in it. 🌷
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🦷
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         GOODBYE
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="dental">
+            🦷💙🫧
+        </div>
+
+        <h2>Okay, Kea...</h2>
+
+        <div class="thought hand">
+
+            Go and have an amazing day. 💙
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🫧
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         FINAL
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought hand">
+
+            Remember that I love you...
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🤍
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         FINAL 2
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="thought hand">
+
+            ...and Jesus loves you even more. 🤍
+
+        </div>
+
+        <button class="next" onclick="nextSlide()">
+            NEXT 🫧
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         FINAL GOODBYE
+    ====================================== -->
+
+    <section class="slide">
+
+        <div class="dental">
+            🦷✨🫧
+        </div>
+
+        <div class="thought hand">
+
+            See you again tonight. 🌙
+
+        </div>
+
+        <p
+            class="hand"
+            style="
+                margin-top:22px;
+                font-size:2rem;
+                color:white;
+                text-shadow:2px 2px 0 #4b9fd0;
+            "
+        >
+            Love, Kamo 🤍
+        </p>
+
+    </section>
+
+
+    <!-- PAGE NUMBER -->
+
+    <div class="page" id="pageNumber">
+        1 / 32
+    </div>
+
+</main>
+
+
+<script>
+
+/* ==========================================
+   SLIDESHOW
+========================================== */
+
+let currentSlide = 0;
+
+const slides = document.querySelectorAll(".slide");
+
+const pageNumber =
+    document.getElementById("pageNumber");
+
+
+function nextSlide() {
+
+    if (currentSlide < slides.length - 1) {
+
+        slides[currentSlide]
+            .classList.remove("active");
+
+        currentSlide++;
+
+        slides[currentSlide]
+            .classList.add("active");
+
+        pageNumber.textContent =
+            `${currentSlide + 1} / ${slides.length}`;
+    }
+}
+
+
+/* ==========================================
+   FEELINGS
+========================================== */
+
+function selectFeeling(button) {
+
+    document
+        .querySelectorAll(".feeling")
+        .forEach(item => {
+
+            item.classList.remove("selected");
+
+        });
+
+    button.classList.add("selected");
+
+    localStorage.setItem(
+        "moMorningFeeling",
+        button.innerText
+    );
+}
+
+
+/* ==========================================
+   SAVE RESPONSE
+========================================== */
+
+const feelingText =
+    document.getElementById("feelingText");
+
+if (feelingText) {
+
+    feelingText.addEventListener(
+        "input",
+        function() {
+
+            localStorage.setItem(
+                "moMorningFeelingText",
+                this.value
+            );
+
+        }
+    );
+
+}
+
+
+/* ==========================================
+   DENTAL CONFETTI
+========================================== */
+
+function dentalConfetti() {
+
+    const pieces = [
+        "🦷",
+        "🪥",
+        "🫧",
+        "💙",
+        "✨",
+        "🦷",
+        "🫧",
+        "🪥"
+    ];
+
+    for (let i = 0; i < 55; i++) {
+
+        const piece =
+            document.createElement("div");
+
+        piece.className = "confetti";
+
+        piece.innerText =
+            pieces[
+                Math.floor(
+                    Math.random() * pieces.length
+                )
+            ];
+
+        piece.style.left =
+            Math.random() * 100 + "vw";
+
+        piece.style.fontSize =
+            (Math.random() * 20 + 15) + "px";
+
+        piece.style.animationDuration =
+            (Math.random() * 2 + 2) + "s";
+
+        piece.style.animationDelay =
+            (Math.random() * .7) + "s";
+
+        document.body.appendChild(piece);
+
+        setTimeout(() => {
+
+            piece.remove();
+
+        }, 4000);
+    }
+}
+
+
+/* ==========================================
+   QUIZ
+========================================== */
+
+let quizAnswered = false;
+
+function answerQuiz(button, correct) {
+
+    if (quizAnswered) return;
+
+    if (correct) {
+
+        quizAnswered = true;
+
+        button.classList.add("correct");
+
+        document.getElementById(
+            "quizMessage"
+        ).innerText =
+            "YESSSS! That's right! 🦷💙";
+
+        dentalConfetti();
+
+        setTimeout(() => {
+
+            nextSlide();
+
+        }, 1200);
+
+    } else {
+
+        button.classList.add("wrong");
+
+        document.getElementById(
+            "quizMessage"
+        ).innerText =
+            "Hmmmm... try again, future dentist 😂🦷";
+
+        setTimeout(() => {
+
+            button.classList.remove("wrong");
+
+        }, 700);
+    }
+}
+
+</script>
+
+</body>
+</html>
